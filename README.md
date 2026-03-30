@@ -117,3 +117,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) for details.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/lincolnburrows2017-filesystem-mcp).
+
